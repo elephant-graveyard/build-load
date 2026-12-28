@@ -175,8 +175,8 @@ github.com/sagikazarmark/locafero v0.11.0 h1:1iurJgmM9G3PA/I+wWYIOw/5SyBtxapeHDc
 github.com/sagikazarmark/locafero v0.11.0/go.mod h1:nVIGvgyzw595SUSUE6tvCp3YYTeHs15MvlmU87WwIik=
 github.com/sergi/go-diff v1.4.5 h1:3LvhZn2aCAWagLwIhga3BZiEZ82j5+oQ0vKDwkhjHCI=
 github.com/sergi/go-diff v1.4.5/go.mod h1:A0bzQcvG0E7Rwjx0REVgAGH58e96+X0MeOfepqsbeW4=
-github.com/shipwright-io/build v0.22.2 h1:a2lrwNjaIz2D5k8mgBeTHfg1owtjVjTdUI2A1z9Pz48=
-github.com/shipwright-io/build v0.22.2/go.mod h1:huTVgu6WUHIw2U/VttZIHUqLb/0DyypXrjk3frP/aPY=
+github.com/shipwright-io/build v0.22.3 h1:suQPKYicBHhPj+jtYKUGlFnawBI9MI3cgjLb7U5CK68=
+github.com/shipwright-io/build v0.22.3/go.mod h1:huTVgu6WUHIw2U/VttZIHUqLb/0DyypXrjk3frP/aPY=
 github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8 h1:+jumHNA0Wrelhe64i8F6HNlS8pkoyMv5sreGx2Ry5Rw=
 github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8/go.mod h1:3n1Cwaq1E1/1lhQhtRK2ts/ZwZEhjcQeJQ1RuC6Q/8U=
 github.com/spf13/afero v1.15.0 h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I=
