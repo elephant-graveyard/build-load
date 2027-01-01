@@ -10,7 +10,7 @@ require (
 	github.com/gonvenience/wrap v1.2.3
 	github.com/lucasb-eyer/go-colorful v1.5.0
 	github.com/onsi/ginkgo/v2 v2.41.0
-	github.com/onsi/gomega v1.47.6
+	github.com/onsi/gomega v1.47.7
 	github.com/shipwright-io/build v0.22.3
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
